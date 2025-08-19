@@ -1,0 +1,673 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|c:\\users\\farid\\desktop\\vs\\project2\\domain\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|solutionrelative:domain\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|c:\\users\\farid\\desktop\\vs\\project2\\domain\\models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|solutionrelative:domain\\models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|c:\\users\\farid\\desktop\\vs\\project2\\domain\\models\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|solutionrelative:domain\\models\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|c:\\users\\farid\\desktop\\vs\\project2\\domain\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|solutionrelative:domain\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\helpers\\constants\\notfounmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\helpers\\constants\\notfounmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\interfeices\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\interfeices\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\helpers\\enums\\menuoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\helpers\\enums\\menuoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\interfeices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\interfeices\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\educationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\educationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\interfeices\\ieducationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\interfeices\\ieducationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\controllers\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\controllers\\educationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\interfeices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\interfeices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\exceptions\\notfounexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\exceptions\\notfounexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\userreppsitory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\userreppsitory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\interfeices\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\interfeices\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|c:\\users\\farid\\desktop\\vs\\project2\\domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|solutionrelative:domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\interfeices\\istudentgrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\interfeices\\istudentgrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\interfeices\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\interfeices\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\studentgrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\studentgrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|c:\\users\\farid\\desktop\\vs\\project2\\services\\services\\interfeices\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDDB01E5-94CC-429A-AFB5-2F8011DBD4B8}|Services\\Services.csproj|solutionrelative:services\\services\\interfeices\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|c:\\users\\farid\\desktop\\vs\\project2\\domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92B8D5F-BD42-4883-804F-CB18E4425DEC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\interfeices\\igrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\interfeices\\igrouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\educationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\educationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/DESKTOP_3CT7VGB_SQLEXPRESS02/CodeAcademy/True/SqlTable/dbo.Students.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\repositories\\interfeices\\ieducationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories\\interfeices\\ieducationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\migrations\\20241108194712_studentcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\migrations\\20241108194712_studentcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/DESKTOP_3CT7VGB_SQLEXPRESS02/CodeAcademy/True/SqlTable/dbo.Groups.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|c:\\users\\farid\\desktop\\vs\\project2\\project2\\helpers\\extensions\\consoleextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740574E0-35CB-46DE-9DB5-0574EEB0F76B}|Project2\\Project2.csproj|solutionrelative:project2\\helpers\\extensions\\consoleextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\migrations\\20241107161649_grcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\migrations\\20241107161649_grcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|c:\\users\\farid\\desktop\\vs\\project2\\repositories\\migrations\\20241111191414_users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01D512FA-8A3B-465C-B293-A5FC7436888D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\migrations\\20241111191414_users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\StudentRepository.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:59:59.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentGroup.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\StudentGroup.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\StudentGroup.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\StudentGroup.cs",
+              "RelativeToolTip": "Domain\\Models\\StudentGroup.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:40:33.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GroupController.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\GroupController.cs",
+              "RelativeDocumentMoniker": "Project2\\Controllers\\GroupController.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\GroupController.cs",
+              "RelativeToolTip": "Project2\\Controllers\\GroupController.cs",
+              "ViewState": "AQIAACsBAAAAAAAAAAAqwEkBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T18:34:33.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GroupService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\GroupService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\GroupService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\GroupService.cs",
+              "RelativeToolTip": "Services\\Services\\GroupService.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAAC0AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T18:25:00.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\GroupRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\GroupRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\GroupRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\GroupRepository.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABoAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T18:18:58.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Program.cs",
+              "RelativeDocumentMoniker": "Project2\\Program.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Program.cs",
+              "RelativeToolTip": "Project2\\Program.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAqwE4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T18:35:26.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAAA0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T18:44:22.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Project2\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Project2\\Controllers\\StudentController.cs",
+              "ViewState": "AQIAAEABAAAAAAAAAAAqwF4BAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T20:02:25.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Education.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\Education.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Education.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\Education.cs",
+              "RelativeToolTip": "Domain\\Models\\Education.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T18:42:26.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Group.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\Group.cs",
+              "RelativeToolTip": "Domain\\Models\\Group.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:03:39.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\Student.cs",
+              "RelativeToolTip": "Domain\\Models\\Student.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:29:00.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\StudentService.cs",
+              "RelativeToolTip": "Services\\Services\\StudentService.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAuwDsAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T20:01:54.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NotFounMessage.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Helpers\\Constants\\NotFounMessage.cs",
+              "RelativeDocumentMoniker": "Repositories\\Helpers\\Constants\\NotFounMessage.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Helpers\\Constants\\NotFounMessage.cs",
+              "RelativeToolTip": "Repositories\\Helpers\\Constants\\NotFounMessage.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T08:27:55.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Interfeices\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IBaseRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Interfeices\\IBaseRepository.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAAA0AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:41:15.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MenuOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Helpers\\Enums\\MenuOptions.cs",
+              "RelativeDocumentMoniker": "Project2\\Helpers\\Enums\\MenuOptions.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Helpers\\Enums\\MenuOptions.cs",
+              "RelativeToolTip": "Project2\\Helpers\\Enums\\MenuOptions.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACEAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T20:29:44.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Project2\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Project2\\Controllers\\UserController.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAAEMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T04:09:01.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IStudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfeices\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IStudentService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfeices\\IStudentService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T20:01:29.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\Services\\UserService.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAB4AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T05:49:56.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EducationService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\EducationService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\EducationService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\EducationService.cs",
+              "RelativeToolTip": "Services\\Services\\EducationService.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAAADIAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T10:54:56.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IEducationService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IEducationService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfeices\\IEducationService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IEducationService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfeices\\IEducationService.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABEAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:43:09.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EducationController.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\EducationController.cs",
+              "RelativeDocumentMoniker": "Project2\\Controllers\\EducationController.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Controllers\\EducationController.cs",
+              "RelativeToolTip": "Project2\\Controllers\\EducationController.cs",
+              "ViewState": "AQIAAAsBAAAAAAAAAAAAAB0BAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:58:19.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\BaseRepository.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAABkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:41:42.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotFounException.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Exceptions\\NotFounException.cs",
+              "RelativeDocumentMoniker": "Repositories\\Exceptions\\NotFounException.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Exceptions\\NotFounException.cs",
+              "RelativeToolTip": "Repositories\\Exceptions\\NotFounException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T08:16:15.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfeices\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IUserService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfeices\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T04:07:05.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserReppsitory.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\UserReppsitory.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\UserReppsitory.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\UserReppsitory.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\UserReppsitory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T03:26:05.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Interfeices\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Interfeices\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-12T03:26:28.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Models\\User.cs",
+              "RelativeToolTip": "Domain\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:09:48.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IStudentGroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IStudentGroupRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Interfeices\\IStudentGroupRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IStudentGroupRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Interfeices\\IStudentGroupRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T06:30:48.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Interfeices\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IStudentRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Interfeices\\IStudentRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:58:46.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StudentGroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\StudentGroupRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\StudentGroupRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\StudentGroupRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\StudentGroupRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T06:32:38.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20241111191414_Users.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Migrations\\20241111191414_Users.cs",
+              "RelativeDocumentMoniker": "Repositories\\Migrations\\20241111191414_Users.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Migrations\\20241111191414_Users.cs",
+              "RelativeToolTip": "Repositories\\Migrations\\20241111191414_Users.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T19:14:15.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IGroupService.cs",
+              "RelativeDocumentMoniker": "Services\\Services\\Interfeices\\IGroupService.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Services\\Services\\Interfeices\\IGroupService.cs",
+              "RelativeToolTip": "Services\\Services\\Interfeices\\IGroupService.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAABEAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T18:24:26.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T18:40:56.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IGroupRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IGroupRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Interfeices\\IGroupRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IGroupRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Interfeices\\IGroupRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T18:18:02.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EducationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\EducationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\EducationRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\EducationRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\EducationRepository.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAABoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:45:32.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "dbo.Students [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/DESKTOP_3CT7VGB_SQLEXPRESS02/CodeAcademy/True/SqlTable/dbo.Students.sql",
+              "ToolTip": "dbo.Students [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-11-09T06:28:36.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IEducationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IEducationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Repositories\\Interfeices\\IEducationRepository.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Repositories\\Interfeices\\IEducationRepository.cs",
+              "RelativeToolTip": "Repositories\\Repositories\\Interfeices\\IEducationRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:45:04.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20241108194712_StudentCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Migrations\\20241108194712_StudentCreate.cs",
+              "RelativeDocumentMoniker": "Repositories\\Migrations\\20241108194712_StudentCreate.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Migrations\\20241108194712_StudentCreate.cs",
+              "RelativeToolTip": "Repositories\\Migrations\\20241108194712_StudentCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:47:13.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dbo.Groups [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/DESKTOP_3CT7VGB_SQLEXPRESS02/CodeAcademy/True/SqlTable/dbo.Groups.sql",
+              "ToolTip": "dbo.Groups [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-11-07T16:44:23.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20241107161649_GrCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Migrations\\20241107161649_GrCreate.cs",
+              "RelativeDocumentMoniker": "Repositories\\Migrations\\20241107161649_GrCreate.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Repositories\\Migrations\\20241107161649_GrCreate.cs",
+              "RelativeToolTip": "Repositories\\Migrations\\20241107161649_GrCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-07T16:16:50.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ConsoleExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Helpers\\Extensions\\ConsoleExtension.cs",
+              "RelativeDocumentMoniker": "Project2\\Helpers\\Extensions\\ConsoleExtension.cs",
+              "ToolTip": "C:\\Users\\Farid\\Desktop\\VS\\Project2\\Project2\\Helpers\\Extensions\\ConsoleExtension.cs",
+              "RelativeToolTip": "Project2\\Helpers\\Extensions\\ConsoleExtension.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAkwA8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T08:20:45.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
